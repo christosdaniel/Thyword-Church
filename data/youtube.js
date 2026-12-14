@@ -3,8 +3,14 @@
 window.YOUTUBE_FEED = {
   "channelId": "UCCjGvl3iQ7dkGhlBV8cvYnQ",
   "channelUrl": "https://www.youtube.com/@TIWC__THOP",
-  "updated": "2026-12-12T19:47Z",
+  "updated": "2026-12-14T03:51Z",
   "videos": [
+    {
+      "id": "qMWCTuEpBgc",
+      "title": "FRESH GLORY SUNDAY SERVICE - (TEACHINGS) WITH BISHOP DR. FIIFI MENSAH GREATMAN",
+      "date": "2026-12-13",
+      "description": "FRESH GLORY SUNDAY SERVICE - (TEACHINGS) WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (13/12/26)"
+    },
     {
       "id": "j-Ng5AFIwFU",
       "title": "A NIGHT OF WRESTLE AGAINST PRINCIPALITIES AND POWER - WITH BISHOP DR. FIIFI MENSAH GREATMAN",
