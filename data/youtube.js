@@ -3,8 +3,20 @@
 window.YOUTUBE_FEED = {
   "channelId": "UCCjGvl3iQ7dkGhlBV8cvYnQ",
   "channelUrl": "https://www.youtube.com/@TIWC__THOP",
-  "updated": "2026-12-14T03:51Z",
+  "updated": "2026-12-20T14:39Z",
   "videos": [
+    {
+      "id": "NADyeB4Lkrw",
+      "title": "FRESH GLORY SUNDAY SERVICE - WITH BISHOP DR. FIIFI MENSAH GREATMAN",
+      "date": "2026-12-20",
+      "description": "FRESH GLORY SUNDAY SERVICE - WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (20/12/26)"
+    },
+    {
+      "id": "7bsL3rA1KmE",
+      "title": "FRESH GLORY SUNDAY SERVICE - (TEACHINGS) WITH BISHOP DR. FIIFI MENSAH GREATMAN",
+      "date": "2026-12-20",
+      "description": "FRESH GLORY SUNDAY SERVICE - (TEACHINGS) WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (20/12/26)"
+    },
     {
       "id": "qMWCTuEpBgc",
       "title": "FRESH GLORY SUNDAY SERVICE - (TEACHINGS) WITH BISHOP DR. FIIFI MENSAH GREATMAN",
