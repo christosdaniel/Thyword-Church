@@ -3,19 +3,19 @@
 window.YOUTUBE_FEED = {
   "channelId": "UCCjGvl3iQ7dkGhlBV8cvYnQ",
   "channelUrl": "https://www.youtube.com/@TIWC__THOP",
-  "updated": "2026-12-25T11:38Z",
+  "updated": "2026-12-26T00:12Z",
   "videos": [
-    {
-      "id": "2qKm2E1mFGI",
-      "title": "NINE LESSONS AND CAROLS SERVICE -  WITH BISHOP DR. FIIFI MENSAH GREATMAN",
-      "date": "2026-12-25",
-      "description": "NINE LESSONS AND CAROLS SERVICE - WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (24/12/26)"
-    },
     {
       "id": "9-3JaC7RyEo",
       "title": "CHRISTMAS SERVICE -  WITH BISHOP DR. FIIFI MENSAH GREATMAN",
       "date": "2026-12-25",
       "description": "CHRISTMAS SERVICE - WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (25/12/26)"
+    },
+    {
+      "id": "2qKm2E1mFGI",
+      "title": "NINE LESSONS AND CAROLS SERVICE -  WITH BISHOP DR. FIIFI MENSAH GREATMAN",
+      "date": "2026-12-25",
+      "description": "NINE LESSONS AND CAROLS SERVICE - WITH BISHOP DR. FIIFI MENSAH GREATMAN @THYWORD INTERNATIONAL WORSHIP CENTRE - ASHBREAD - OLD BARRIER (24/12/26)"
     },
     {
       "id": "NADyeB4Lkrw",
